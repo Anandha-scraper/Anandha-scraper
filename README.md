@@ -27,6 +27,17 @@
 
 </div>
 
+## Projects
+
+### Personal Productivity App — Flutter
+
+Cross-platform task, note, birthday, and calendar manager.
+
+* Priority-weighted task tracking with nested subtasks, surfaced on a home dashboard with animated progress rings.
+* Reactive state management via **Provider**, backed by **Firebase Realtime Database** for live data sync across devices.
+* Light/dark theming across the full UI.
+* CI/CD pipeline triggered on version-control pushes — builds the app and rolls out new versions straight to **Firebase App Distribution** for testers, no manual build handoffs.
+
 ## Issues
 
 Spotted something worth fixing, or have an idea for this profile?
